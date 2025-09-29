@@ -1,0 +1,114 @@
+[2025-09-11 09:49:27] [train] style=ghibli steps=100 r=32 lr=0.0001 dtype=torch.bfloat16 device=cuda
+[2025-09-11 09:49:31] [train] step=1/100 loss=0.0957 ema=0.0957 snr_w=1.000 lr_u=1.00e-06 lr_t=1.00e-06 max_vram_mb=3305.8
+[2025-09-11 09:50:12] [train] step=20/100 loss=0.0696 ema=0.0748 snr_w=1.000 lr_u=2.00e-05 lr_t=2.00e-05 max_vram_mb=3339.1
+[2025-09-11 09:50:55] [train] step=40/100 loss=0.2042 ema=0.1052 snr_w=1.000 lr_u=4.00e-05 lr_t=4.00e-05 max_vram_mb=3339.1
+[2025-09-11 09:51:38] [train] step=60/100 loss=0.0121 ema=0.0768 snr_w=1.000 lr_u=6.00e-05 lr_t=6.00e-05 max_vram_mb=3339.1
+[2025-09-11 09:52:21] [train] step=80/100 loss=0.1303 ema=0.0895 snr_w=0.960 lr_u=8.00e-05 lr_t=8.00e-05 max_vram_mb=3339.1
+[2025-09-11 09:53:04] [train] step=100/100 loss=0.0464 ema=0.0580 snr_w=0.605 lr_u=1.00e-04 lr_t=1.00e-04 max_vram_mb=3339.1
+[2025-09-11 09:53:37] [eval] idx=1 CLIP=40.3912 | A young woman in a yellow patterned kimono smiles before an old wooden storefront, Ghibli-style anime.
+[2025-09-11 09:53:53] [eval] idx=2 CLIP=38.5037 | A group of cheerful elderly women with hair buns crowd around canned food at a table, Ghibli-style anime.
+[2025-09-11 09:54:09] [eval] idx=3 CLIP=38.7099 | A determined boy with a head bandage stands in the wind as leaves fly, a red house and trees behind, Ghibli-style anime.
+[2025-09-11 09:54:25] [eval] idx=4 CLIP=42.0636 | A young woman in a yellow kimono leads a line of broom-wielding grandmothers along a grassy path, Ghibli-style anime.
+[2025-09-11 09:54:41] [eval] idx=5 CLIP=34.4664 | A young man in a pale yukata leans forward with a confident grin indoors, Ghibli-style anime.
+[2025-09-11 09:54:57] [eval] idx=6 CLIP=40.6183 | An athletic man wearing a red headscarf and yellow robe shouts mid-motion against a bright sky, Ghibli-style anime.
+[2025-09-11 09:55:13] [eval] idx=7 CLIP=35.8674 | A crowd of tiny white blob spirits happily swarm across the scene, Ghibli-style anime.
+[2025-09-11 09:55:29] [eval] idx=8 CLIP=35.6054 | A wounded white pelican with ruffled feathers and a blood-stained beak stands before a wooden wall, Ghibli-style anime.
+[2025-09-11 09:55:45] [eval] idx=9 CLIP=34.9114 | A squat goblin-like creature with a huge pink nose sits on a mossy path tugging ropes, Ghibli-style anime.
+[2025-09-11 09:56:01] [eval] idx=10 CLIP=39.7166 | A boy with a head bandage and a big-nosed goblin sit at a cottage table with cups, green door behind, Ghibli-style anime.
+[2025-09-11 09:56:17] [eval] idx=11 CLIP=39.3483 | A young woman in a red dress and white apron spreading butter on bread, sitting at a breakfast table with a teapot, cup, and jam jar, surrounded by flowers, morning sunlight shining through the window, Studio Ghibli style
+[2025-09-11 09:56:33] [eval] idx=12 CLIP=38.4029 | An old man with long white hair and a huge mustache, wearing black robes with glowing green ornaments, close-up portrait with detailed wrinkles, wise and serious expression, Studio Ghibli style
+[2025-09-11 09:56:49] [eval] idx=13 CLIP=37.9572 | A large bird king wearing a crown and red cape, standing proudly on a wooden platform inside a cave, with parrots carrying a coffin, dramatic lighting, Studio Ghibli fantasy scene
+[2025-09-11 09:57:05] [eval] idx=14 CLIP=38.5256 | A young boy and girl hugging each other near a lake, sunset sky with golden clouds and autumn trees in the background, emotional and warm moment, Studio Ghibli style
+[2025-09-11 09:57:21] [eval] idx=15 CLIP=38.2783 | A boy sitting at a wooden desk by a window, surrounded by books and papers, daylight streaming through green trees outside, quiet and thoughtful atmosphere, Studio Ghibli hand-drawn style
+[2025-09-11 09:57:37] [eval] idx=16 CLIP=33.2925 | A boy and girl with serious expressions, leaning close together, looking forward with determination, dramatic anime close-up, Studio Ghibli cinematic style
+[2025-09-11 09:57:53] [eval] idx=17 CLIP=42.8304 | An old man with long white hair and mustache walking with a young boy by a grassy field near the sea, dramatic clouds in the sky, Studio Ghibli style
+[2025-09-11 09:58:09] [eval] idx=18 CLIP=32.0576 | A boy carving feathers with a knife on a wooden desk, surrounded by pencils, books, and tools, detailed hands and feather shavings, Studio Ghibli style, creative atmosphere
+[2025-09-11 09:58:25] [eval] idx=19 CLIP=35.8815 | Two boys in traditional clothes surrounded by glowing floating spirit creatures in a forest at night, magical and whimsical Studio Ghibli fantasy scene
+[2025-09-11 09:58:41] [eval] idx=20 CLIP=44.4379 | Two boys watching fireworks in the night sky, standing on a grassy hill, colorful bright explosions illuminating their faces, Studio Ghibli anime aesthetic
+[2025-09-11 09:58:56] [eval] idx=21 CLIP=31.9378 | A young boy staring seriously at a glowing face inside the flames, in a dim rustic kitchen, Studio Ghibli style
+[2025-09-11 09:59:12] [eval] idx=22 CLIP=36.0112 | A cheerful boy eating a dessert with red jam all over his face, sitting by a sunny window with flowers, Studio Ghibli style
+[2025-09-11 09:59:28] [eval] idx=23 CLIP=36.0421 | A boy tied up in a dark butcher room, staring angrily at a parrot chef sharpening a knife, dark atmosphere, Studio Ghibli style
+[2025-09-11 09:59:44] [eval] idx=24 CLIP=43.5833 | A boy with partly shaved hair surrounded by colorful parrots flying in the bright blue sky, Studio Ghibli style
+[2025-09-11 10:00:00] [eval] idx=25 CLIP=31.9421 | A close-up of a heron biting a stick with its beak, sharp gaze, water background, Studio Ghibli style
+[2025-09-11 10:00:16] [eval] idx=26 CLIP=36.1271 | A shocked boy overwhelmed by a swarm of frogs crawling over his body, in a green forest, Studio Ghibli style
+[2025-09-11 10:00:32] [eval] idx=27 CLIP=33.9790 | An old woman in a yellow kimono leaning on a wooden window, smiling slyly, Studio Ghibli style
+[2025-09-11 10:00:48] [eval] idx=28 CLIP=34.5035 | A determined boy cutting into a giant creature with a knife, surrounded by many small white spirits, Studio Ghibli style
+[2025-09-11 10:01:04] [eval] idx=29 CLIP=40.7971 | A tense face-to-face confrontation between a boy and a heron, both staring into each other's eyes, Studio Ghibli style
+[2025-09-11 10:01:20] [eval] idx=30 CLIP=37.9169 | A dramatic flock of colorful parrots flying up from the ocean, powerful and dynamic scene, Studio Ghibli style
+[2025-09-11 10:01:36] [eval] idx=31 CLIP=36.3592 | two anime characters flying hand in hand, girl in striped dress leads the boy through a swirling red fiery vortex background, dynamic action shot, Studio Ghibli style
+[2025-09-11 10:01:52] [eval] idx=32 CLIP=34.5321 | cozy countryside stone cottage covered with flowers and vines, red door, vegetable garden in front, ocean with white sail ships in background, bright sunny day, Studio Ghibli painting style
+[2025-09-11 10:02:08] [eval] idx=33 CLIP=38.7292 | anime boy and girl standing together at cottage doorway, girl in striped shirt and apron, boy in gray uniform, sunlight shining, garden flowers around, peaceful Studio Ghibli aesthetic
+[2025-09-11 10:02:24] [eval] idx=34 CLIP=37.9717 | anime man holding sword surrounded by colorful parrots, surprised expression, lush green forest background, whimsical Studio Ghibli style
+[2025-09-11 10:02:40] [eval] idx=35 CLIP=35.2486 | fantasy cave full of anthropomorphic birds, green parrots marching in line, red and blue birds watching, nests with eggs, whimsical magical atmosphere, Studio Ghibli style
+[2025-09-11 10:02:56] [eval] idx=36 CLIP=28.2064 | anime boy standing under giant circular spiritual barrier decorated with white paper streamers, dramatic lighting, mystical atmosphere, Studio Ghibli cinematic style
+[2025-09-11 10:03:12] [eval] idx=37 CLIP=26.1003 | anime boy wrapped in white paper talismans, struggling expression, dynamic dramatic moment, mystical ritual, Studio Ghibli dark fantasy style
+[2025-09-11 10:03:28] [eval] idx=38 CLIP=28.8349 | close up of anime girl’s face, wind blowing her hair, torn paper strips around her, determined yet emotional expression, dramatic cinematic Studio Ghibli anime style
+[2025-09-11 10:03:43] [eval] idx=39 CLIP=36.6471 | wise old man with long white hair and beard, carefully stacking mystical stone blocks with a stick, glowing warm sunlight in background, Studio Ghibli magical realism style
+[2025-09-11 10:03:59] [eval] idx=40 CLIP=33.2520 | anime boy facing old white haired sage, both holding mystical white stone blocks, dramatic confrontation under cloudy sky, Studio Ghibli epic style
+[2025-09-11 10:04:15] [eval] idx=41 CLIP=40.9324 | A young pilot wearing a cap and goggles flies a small red-and-blue airplane above the clouds, determined expression, Studio Ghibli anime style, bright sky and green fields below, cinematic angle, warm colors, detailed hand-drawn look
+[2025-09-11 10:04:31] [eval] idx=42 CLIP=33.7672 | A barefoot boy in traditional Japanese clothing runs across the grass carrying a toolbox, watching colorful vintage airplanes soaring in the sky, Studio Ghibli style, sunny day, fluffy clouds, whimsical and adventurous atmosphere
+[2025-09-11 10:04:47] [eval] idx=43 CLIP=39.9890 | A man in a suit, bowler hat, and mustache raises his hand confidently, dramatic sky with orange and blue clouds behind him, Studio Ghibli anime style, strong personality, cinematic lighting, detailed hand-painted look
+[2025-09-11 10:05:03] [eval] idx=44 CLIP=39.9533 | A tall man in a suit and bowler hat smiles and speaks closely to a young boy wearing a cap and glasses, under a glowing moonlit sky, Studio Ghibli style, warm expressive faces, magical nighttime atmosphere, anime illustration
+[2025-09-11 10:05:19] [eval] idx=45 CLIP=31.1215 | *** Begin Patch
+[2025-09-11 10:05:35] [eval] idx=46 CLIP=29.8533 | *** Begin Patch
+[2025-09-11 10:05:51] [eval] idx=47 CLIP=36.0025 | A young student with glasses sits at a wooden school desk, sketching designs with a ruler and paper, old-fashioned Japanese classroom, warm lighting, Studio Ghibli anime style, nostalgic atmosphere, hand-drawn detail
+[2025-09-11 10:06:07] [eval] idx=48 CLIP=37.2606 | A boy in a school uniform kneels across from a girl in a colorful kimono inside a small Japanese room, traditional sliding doors and books in the background, Studio Ghibli anime style, intimate warm scene, nostalgic atmosphere
+[2025-09-11 10:06:23] [eval] idx=49 CLIP=38.7778 | A bustling train station in early 20th century Japan, green rooftops, red trams, people walking with luggage, Studio Ghibli anime style, highly detailed cityscape, warm nostalgic colors, hand-painted look
+[2025-09-11 10:06:39] [eval] idx=50 CLIP=41.4676 | Two young men in pastel-colored suits carrying luggage inside a crowded station, surrounded by travelers in kimonos and coats, Studio Ghibli anime style, vintage atmosphere, warm tones, expressive faces, detailed background
+[2025-09-11 10:06:55] [eval] idx=51 CLIP=40.5347 | a group of factory workers gathering outside a wooden factory building with Japanese signs on the wall, clear blue sky with fluffy clouds, detailed anime background, Studio Ghibli style
+[2025-09-11 10:07:11] [eval] idx=52 CLIP=30.9504 | young engineer presenting airplane blueprints to two older colleagues inside an office with a big window, intense discussion, Studio Ghibli style anime illustration
+[2025-09-11 10:07:27] [eval] idx=53 CLIP=38.6484 | soldiers transporting an airplane on an ox cart at dusk, Japanese rising sun symbol on the plane, cinematic lighting, Studio Ghibli anime art
+[2025-09-11 10:07:43] [eval] idx=54 CLIP=37.3374 | two engineers in suits and hats holding stopwatches, watching the sky with determination, anime art in Studio Ghibli style
+[2025-09-11 10:07:59] [eval] idx=55 CLIP=34.8896 | a close-up of traditional Japanese sweets wrapped in newspaper, sponge cake with red bean filling, cozy atmosphere, Studio Ghibli food illustration
+[2025-09-11 10:08:14] [eval] idx=56 CLIP=30.5388 | giant metallic airplane flying in the sky, multiple cockpits with passengers, highly detailed anime illustration, Studio Ghibli style aviation concept art
+[2025-09-11 10:08:30] [eval] idx=57 CLIP=36.4789 | inside a metallic airplane cabin, young engineer and colleagues in suits sitting on red seats, detailed interior, Studio Ghibli style anime
+[2025-09-11 10:08:46] [eval] idx=58 CLIP=36.2029 | young Japanese engineer talking with a foreign man with mustache inside a luxurious train cabin, red sofa and wooden panels, Studio Ghibli style
+[2025-09-11 10:09:02] [eval] idx=59 CLIP=36.3670 | grand airplane takeoff with vintage cars carrying cheering people waving flags, CAPRONI written on the car, bright daytime scene, Studio Ghibli style
+[2025-09-11 10:09:18] [eval] idx=60 CLIP=36.5990 | two men standing on top of the clouds at sunset, gazing at the horizon, magical dreamy atmosphere, Studio Ghibli anime style
+[2025-09-11 10:09:34] [eval] idx=61 CLIP=32.0443 | two pilots in vintage flight suits and goggles splashed with black oil, surprised expressions, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:09:50] [eval] idx=62 CLIP=40.4378 | young man in white suit and glasses standing in front of a military airplane with soldiers, dramatic cloudy sky, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:10:06] [eval] idx=63 CLIP=39.6256 | smiling young woman in a straw hat and yellow dress in a sunny field with flowers, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:10:22] [eval] idx=64 CLIP=38.1392 | romantic couple painting on a sunny hillside, man holding umbrella for woman, gentle wind, flowers and green grass, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:10:38] [eval] idx=65 CLIP=38.9814 | young man in suit staring at wreckage of a destroyed airplane in a hangar, dramatic lighting, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:10:54] [eval] idx=66 CLIP=38.2446 | couple standing together under an umbrella in heavy rain, intimate moment, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:11:10] [eval] idx=67 CLIP=36.8407 | older man in suit smiling with a cigarette in hand, confident expression, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:11:26] [eval] idx=68 CLIP=40.5690 | young woman in red dress standing on balcony, paper glider flying away into green forest, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:11:42] [eval] idx=69 CLIP=42.9809 | romantic scene of young woman in red dress talking with young man in glasses on a staircase, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:11:58] [eval] idx=70 CLIP=40.8995 | two young engineers in a hangar looking at a large silver airplane under construction, anime style, Studio Ghibli, The Wind Rises
+[2025-09-11 10:12:14] [eval] idx=71 CLIP=35.0590 | Studio Ghibli style, two young men in white shirts studying a large blueprint together inside a softly lit workshop, one wears round glasses, the other looks focused, warm nostalgic atmosphere
+[2025-09-11 10:12:30] [eval] idx=72 CLIP=37.4195 | Studio Ghibli anime style, young man in traditional Japanese yukata sitting on tatami room, surrounded by scattered papers and blueprints, sliding doors open to green countryside garden, calm daylight, detailed background
+[2025-09-11 10:12:46] [eval] idx=73 CLIP=35.2915 | Studio Ghibli style, crowded room full of engineers in white shirts, one young man with glasses presenting a design at the front, lively discussion, blackboard and papers everywhere, warm yellow indoor lighting
+[2025-09-11 10:13:02] [eval] idx=74 CLIP=33.7925 | Studio Ghibli art style, outdoor hospital terrace with patients in sleeping bags lying in beds, nurse checking them, autumn forest background with train passing in distance, melancholic yet peaceful mood
+[2025-09-11 10:13:17] [eval] idx=75 CLIP=35.3307 | Studio Ghibli anime style, large room filled with engineers at wooden desks drafting airplane blueprints, detailed rulers and compasses, top-down perspective, warm nostalgic lighting
+[2025-09-11 10:13:33] [eval] idx=76 CLIP=43.0769 | Studio Ghibli style, romantic scene at a train station, man in coat and hat hugging woman in red hat and scarf, emotional farewell atmosphere, night background with train
+[2025-09-11 10:13:49] [eval] idx=77 CLIP=36.5753 | Studio Ghibli anime style, beautiful young woman in red floral kimono with a white flower in her hair, smiling softly as petals fall around her, night sky background, magical and romantic mood
+[2025-09-11 10:14:05] [eval] idx=78 CLIP=37.2264 | Studio Ghibli style, young man in suit gently holding young woman in floral kimono, intimate and tender moment in a Japanese tatami room, soft warm lighting
+[2025-09-11 10:14:21] [eval] idx=79 CLIP=39.8028 | Studio Ghibli anime style, young man in suit and young woman in colorful kimono sitting on tatami floor, tea set between them, traditional Japanese room background, calm and elegant atmosphere
+[2025-09-11 10:14:37] [eval] idx=80 CLIP=38.0281 | Studio Ghibli style, two elderly women in traditional Japanese kimono sitting on tatami floor, one kind and smiling, the other stern with round glasses, traditional interior background, warm nostalgic feeling
+[2025-09-11 10:14:53] [eval] idx=81 CLIP=44.6970 | A young girl with short brown hair sits in the backseat of a car, holding a bouquet of pink flowers, surrounded by bags and boxes. She looks nervous and uneasy. Studio Ghibli anime style, hand-drawn, cinematic frame.
+[2025-09-11 10:15:09] [eval] idx=82 CLIP=35.5438 | A little girl in a white and green outfit stands in front of a moss-covered stone statue with a smiling face, beside a parked car in a mysterious forest. Studio Ghibli background, magical atmosphere.
+[2025-09-11 10:15:25] [eval] idx=83 CLIP=40.9964 | A colorful fantasy street with whimsical buildings decorated with moons, stars, and lanterns. A family of three walks through the empty town. Vibrant Studio Ghibli anime style, hand-painted background.
+[2025-09-11 10:15:41] [eval] idx=84 CLIP=38.7344 | A man and woman greedily eat a feast of meat dishes at a wooden table, while their daughter stands behind them looking worried. Studio Ghibli anime style, detailed food illustration.
+[2025-09-11 10:15:57] [eval] idx=85 CLIP=33.2746 | A mysterious boy with short green hair blows glowing shards of light from his hand, standing on a red bridge at sunset. Dramatic Studio Ghibli anime style, magical realism.
+[2025-09-11 10:16:13] [eval] idx=86 CLIP=37.7106 | A grotesque pig with human-like features eats messily, food and grease covering its face. Transformation scene in Studio Ghibli anime style, surreal and unsettling.
+[2025-09-11 10:16:29] [eval] idx=87 CLIP=35.6272 | A night scene of a small restaurant with red lanterns and stained glass windows, inside shadowy spirit figures eat silently in the mist. Studio Ghibli atmosphere, eerie and magical.
+[2025-09-11 10:16:45] [eval] idx=88 CLIP=36.5366 | A little girl in a green and white outfit runs down a dimly lit street filled with strange black shadow spirits. Fantasy town with lanterns glowing at night. Studio Ghibli anime style, suspenseful mood.
+[2025-09-11 10:17:01] [eval] idx=89 CLIP=36.1694 | Dozens of mysterious flying creatures wearing ritual masks and red robes float in the air near a bridge decorated with lanterns. Studio Ghibli anime style, surreal and dreamlike.
+[2025-09-11 10:17:17] [eval] idx=90 CLIP=35.1648 | A determined boy with short dark hair protects a frightened girl, holding her close while standing against a dark wall. Studio Ghibli anime style, dramatic cinematic moment.
+[2025-09-11 10:17:32] [eval] idx=91 CLIP=30.6136 | A grand Japanese bathhouse at night, glowing with warm golden light, intricate wooden architecture with green tiled roofs, fantasy atmosphere, Studio Ghibli anime style.
+[2025-09-11 10:17:48] [eval] idx=92 CLIP=39.4172 | A young boy in a white robe protecting a girl in a green outfit, pushing back a frightened frog spirit on a red bridge, dramatic scene, hand-drawn anime style.
+[2025-09-11 10:18:04] [eval] idx=93 CLIP=37.1291 | An old man with many arms, large glasses, and a long beard, working among pipes and gears, mysterious steampunk atmosphere, Ghibli style.
+[2025-09-11 10:18:20] [eval] idx=94 CLIP=31.1733 | Cute soot sprites with big round eyes carrying colorful star-shaped candies, playful scene on a dark floor, whimsical and magical atmosphere, anime illustration.
+[2025-09-11 10:18:36] [eval] idx=95 CLIP=32.6043 | Adorable yellow duck spirits bathing together in wooden tubs filled with steaming water, cheerful and funny mood, soft pastel anime style.
+[2025-09-11 10:18:52] [eval] idx=96 CLIP=37.2405 | An old witch with a large head, white hair in a bun, and exaggerated makeup, sitting at a desk with books, potions, and a quill pen, lit by a warm lamp, fantasy anime style.
+[2025-09-11 10:19:08] [eval] idx=97 CLIP=33.0232 | A giant old witch angrily grabbing a frightened little girl wearing a green-striped shirt, intense dramatic scene, Studio Ghibli anime style.
+[2025-09-11 10:19:24] [eval] idx=98 CLIP=40.0946 | A young girl with short brown hair and a green-striped shirt standing nervously among strange women with pale faces, kimonos, and fans, crowded and tense atmosphere, anime style.
+[2025-09-11 10:19:40] [eval] idx=99 CLIP=38.1707 | A young girl in a red kimono smiling and waving at the door of a dim corridor, hopeful and warm expression, hand-painted anime illustration.
+[2025-09-11 10:19:56] [eval] idx=100 CLIP=41.3041 | A mysterious spirit with a white mask and black robe standing alone on a red wooden bridge in daylight, quiet and surreal atmosphere, Ghibli-inspired anime style.
+[2025-09-11 10:20:13] [eval] CLIP_avg=36.8385 over 100 images
+[2025-09-11 10:20:45] [eval] FID=187.9026
+[2025-09-11 10:23:45] [eval] LPIPS_diversity=0.757356
+[2025-09-11 10:50:43] [eval] CLIP_avg=35.8238 over 100 images
+[2025-09-11 10:51:04] [eval] FID=191.9063
+[2025-09-11 10:53:59] [eval] LPIPS_diversity=0.775824
+[2025-09-11 10:53:59] [compare] CLIP Δ=1.0147 FID Δ=-4.0037 KID Δ=0.000000

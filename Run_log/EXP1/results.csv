@@ -1,0 +1,1 @@
+exp,method,style,FID,CLIP,IS,KID,LPIPS_diversity,train_time_sec,steps,rank,lr_unet,lr_text,gen_dir,ckpt_dir,run_id,cfg_tag,max_vram_mb,ckpt_size_mb,token,train_text_encoder
